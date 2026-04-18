@@ -1,0 +1,1929 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Salim Rahman | Corporate Performance Coach</title>
+<meta name="description" content="Salim Rahman is a Corporate Performance Coach with 18 years of experience helping leaders, managers, and executive teams achieve measurable results." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+<style>
+/* ===== CSS VARIABLES ===== */
+:root {
+  --primary: #3BAFCA;
+  --primary-dark: #2d94ad;
+  --secondary: #1F2937;
+  --bg: #ffffff;
+  --grey-light: #f5f5f5;
+  --grey-mid: #e8e8e8;
+  --grey-text: #6b7280;
+  --text: #1F2937;
+  --radius: 6px;
+  --radius-lg: 12px;
+  --shadow: 0 4px 24px rgba(0,0,0,0.07);
+  --shadow-hover: 0 8px 40px rgba(59,175,202,0.15);
+  --font-main: 'Poppins', sans-serif;
+  --font-display: 'DM Serif Display', serif;
+  --transition: all 0.3s ease;
+  --max-w: 1160px;
+}
+
+/* ===== RESET ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-main); color: var(--text); background: var(--bg); line-height: 1.7; font-size: 16px; overflow-x: hidden; }
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* ===== PAGES ===== */
+.page { display: none; }
+.page.active { display: block; }
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.anim-fadeup { animation: fadeUp 0.7s ease both; }
+.anim-fadein { animation: fadeIn 0.7s ease both; }
+.anim-delay-1 { animation-delay: 0.1s; }
+.anim-delay-2 { animation-delay: 0.2s; }
+.anim-delay-3 { animation-delay: 0.3s; }
+.anim-delay-4 { animation-delay: 0.4s; }
+.anim-delay-5 { animation-delay: 0.5s; }
+
+/* scroll-reveal */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ===== LAYOUT ===== */
+.container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+.section { padding: 90px 0; }
+.section-sm { padding: 60px 0; }
+.section-alt { background: var(--grey-light); }
+
+/* ===== TYPOGRAPHY ===== */
+h1,h2,h3,h4 { line-height: 1.25; font-weight: 700; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
+h2 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); }
+h3 { font-size: 1.25rem; }
+h4 { font-size: 1.05rem; }
+.display-font { font-family: var(--font-display); font-weight: 400; }
+.text-primary { color: var(--primary); }
+.text-grey { color: var(--grey-text); }
+.text-center { text-align: center; }
+.text-sm { font-size: 0.9rem; }
+.text-lg { font-size: 1.1rem; }
+p + p { margin-top: 1em; }
+.lead { font-size: 1.1rem; color: var(--grey-text); line-height: 1.85; }
+
+/* ===== SECTION LABEL ===== */
+.section-label {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--primary);
+  margin-bottom: 16px;
+}
+.section-label::before {
+  content: ''; display: block; width: 28px; height: 2px; background: var(--primary);
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 13px 30px; border-radius: var(--radius);
+  font-family: var(--font-main); font-size: 0.92rem; font-weight: 600;
+  cursor: pointer; transition: var(--transition); border: 2px solid transparent;
+  letter-spacing: 0.02em;
+}
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(59,175,202,0.35); }
+.btn-outline { background: transparent; color: var(--primary); border-color: var(--primary); }
+.btn-outline:hover { background: var(--primary); color: #fff; transform: translateY(-2px); }
+.btn-white { background: #fff; color: var(--secondary); }
+.btn-white:hover { background: var(--grey-light); transform: translateY(-2px); }
+.btn-lg { padding: 16px 38px; font-size: 1rem; }
+
+/* ===== HEADER / NAV ===== */
+header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--grey-mid);
+  transition: box-shadow 0.3s;
+}
+header.scrolled { box-shadow: var(--shadow); }
+.nav-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 72px;
+}
+.logo {
+  font-weight: 700; font-size: 1.2rem; color: var(--secondary);
+  display: flex; flex-direction: column; line-height: 1.2;
+}
+.logo span { color: var(--primary); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; }
+.nav-links { display: flex; align-items: center; gap: 6px; }
+.nav-links a {
+  padding: 8px 14px; border-radius: var(--radius); font-size: 0.9rem; font-weight: 500;
+  color: var(--grey-text); transition: var(--transition);
+}
+.nav-links a:hover, .nav-links a.active { color: var(--primary); background: rgba(59,175,202,0.08); }
+.nav-cta { margin-left: 12px; }
+.hamburger {
+  display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 6px;
+}
+.hamburger span { display: block; width: 24px; height: 2px; background: var(--secondary); border-radius: 2px; transition: var(--transition); }
+.mobile-nav {
+  display: none; position: fixed; top: 72px; left: 0; right: 0;
+  background: #fff; border-bottom: 1px solid var(--grey-mid);
+  padding: 20px 24px; z-index: 999; box-shadow: var(--shadow);
+}
+.mobile-nav.open { display: block; }
+.mobile-nav a {
+  display: block; padding: 12px 0; font-weight: 500; font-size: 1rem;
+  border-bottom: 1px solid var(--grey-light); color: var(--text);
+}
+.mobile-nav a:last-child { border-bottom: none; }
+
+/* ===== HERO ===== */
+.hero {
+  padding: 160px 0 100px;
+  background: linear-gradient(135deg, #f8fcfd 0%, #eef8fb 40%, #fff 100%);
+  position: relative; overflow: hidden;
+}
+.hero::before {
+  content: ''; position: absolute; top: -60px; right: -80px;
+  width: 520px; height: 520px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(59,175,202,0.09) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(59,175,202,0.1); border: 1px solid rgba(59,175,202,0.25);
+  border-radius: 100px; padding: 6px 16px; font-size: 0.8rem; font-weight: 600;
+  color: var(--primary); margin-bottom: 24px;
+}
+.hero-badge::before { content: '●'; font-size: 0.5rem; }
+.hero h1 { margin-bottom: 20px; }
+.hero h1 em { font-style: italic; color: var(--primary); font-family: var(--font-display); }
+.hero .lead { margin-bottom: 36px; max-width: 480px; }
+.hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+.hero-stats {
+  display: flex; gap: 32px; margin-top: 48px; padding-top: 36px;
+  border-top: 1px solid var(--grey-mid);
+}
+.hero-stat strong { display: block; font-size: 2rem; font-weight: 800; color: var(--secondary); line-height: 1; }
+.hero-stat span { font-size: 0.82rem; color: var(--grey-text); font-weight: 500; margin-top: 4px; display: block; }
+.hero-visual {
+  position: relative; display: flex; justify-content: center; align-items: center;
+}
+.hero-card-main {
+  background: var(--secondary); color: #fff; border-radius: var(--radius-lg);
+  padding: 40px; width: 100%; max-width: 380px;
+  box-shadow: 0 20px 60px rgba(31,41,55,0.2);
+}
+.hero-card-main .avatar {
+  width: 72px; height: 72px; border-radius: 50%; margin-bottom: 16px;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.8rem; font-weight: 700; color: #fff; font-family: var(--font-display);
+}
+.hero-card-main h3 { color: #fff; font-size: 1.35rem; margin-bottom: 4px; }
+.hero-card-main .role { color: var(--primary); font-size: 0.82rem; font-weight: 500; margin-bottom: 20px; }
+.hero-card-main .tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.hero-card-main .tag {
+  background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 100px; padding: 4px 12px; font-size: 0.75rem; color: rgba(255,255,255,0.85);
+}
+.hero-floating {
+  position: absolute; bottom: -20px; right: -20px;
+  background: #fff; border-radius: var(--radius-lg); padding: 16px 20px;
+  box-shadow: var(--shadow); display: flex; align-items: center; gap: 12px;
+}
+.hero-floating .icon { font-size: 1.6rem; }
+.hero-floating strong { display: block; font-size: 0.95rem; color: var(--secondary); }
+.hero-floating span { font-size: 0.75rem; color: var(--grey-text); }
+
+/* ===== TRUSTED LOGOS ===== */
+.trusted { padding: 40px 0; border-bottom: 1px solid var(--grey-mid); }
+.trusted-inner { display: flex; align-items: center; gap: 48px; flex-wrap: wrap; }
+.trusted-label { font-size: 0.8rem; font-weight: 600; color: var(--grey-text); text-transform: uppercase; letter-spacing: 0.08em; white-space: nowrap; }
+.trusted-logos { display: flex; gap: 36px; flex-wrap: wrap; align-items: center; flex: 1; }
+.trusted-logo {
+  font-weight: 700; font-size: 0.95rem; color: var(--grey-mid);
+  letter-spacing: 0.05em; text-transform: uppercase; transition: var(--transition);
+}
+.trusted-logo:hover { color: var(--grey-text); }
+
+/* ===== SERVICES GRID ===== */
+.services-overview-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 48px; }
+.service-card-main {
+  background: #fff; border: 1px solid var(--grey-mid); border-radius: var(--radius-lg);
+  padding: 36px 30px; transition: var(--transition);
+}
+.service-card-main:hover { border-color: var(--primary); box-shadow: var(--shadow-hover); transform: translateY(-4px); }
+.service-icon {
+  width: 54px; height: 54px; border-radius: var(--radius);
+  background: rgba(59,175,202,0.1); display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem; margin-bottom: 20px;
+}
+.service-card-main h3 { margin-bottom: 10px; }
+.service-card-main p { color: var(--grey-text); font-size: 0.92rem; }
+
+/* ===== ABOUT STRIP ===== */
+.about-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.about-strip-visual {
+  position: relative;
+}
+.about-box {
+  background: var(--secondary); color: #fff; border-radius: var(--radius-lg);
+  padding: 48px 40px; position: relative; overflow: hidden;
+}
+.about-box::before {
+  content: '"'; position: absolute; top: -10px; left: 24px;
+  font-family: var(--font-display); font-size: 120px; color: rgba(59,175,202,0.15); line-height: 1;
+}
+.about-box p { font-size: 1.05rem; line-height: 1.8; color: rgba(255,255,255,0.9); position: relative; z-index: 1; }
+.about-box .attribution { margin-top: 20px; font-size: 0.85rem; color: var(--primary); font-weight: 600; }
+.skill-bars { margin-top: 32px; }
+.skill-bar { margin-bottom: 20px; }
+.skill-bar-label { display: flex; justify-content: space-between; font-size: 0.88rem; font-weight: 600; margin-bottom: 8px; }
+.skill-bar-track { background: var(--grey-mid); border-radius: 100px; height: 6px; overflow: hidden; }
+.skill-bar-fill { height: 100%; border-radius: 100px; background: linear-gradient(90deg, var(--primary), var(--primary-dark)); transition: width 1.2s ease; }
+
+/* ===== WHAT I OFFER ===== */
+.offer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 48px; }
+.offer-card {
+  background: var(--grey-light); border-radius: var(--radius-lg); padding: 32px 28px;
+  transition: var(--transition); cursor: default; position: relative; overflow: hidden;
+}
+.offer-card::after {
+  content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+  background: var(--primary); transform: scaleX(0); transform-origin: left;
+  transition: transform 0.3s ease;
+}
+.offer-card:hover { background: #fff; box-shadow: var(--shadow-hover); transform: translateY(-4px); }
+.offer-card:hover::after { transform: scaleX(1); }
+.offer-card .num { font-size: 0.75rem; font-weight: 700; color: var(--primary); letter-spacing: 0.1em; margin-bottom: 12px; }
+.offer-card h3 { margin-bottom: 10px; font-size: 1.1rem; }
+.offer-card p { font-size: 0.88rem; color: var(--grey-text); }
+
+/* ===== WHY CHOOSE ===== */
+.why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 48px; }
+.why-card {
+  text-align: center; padding: 36px 24px;
+  background: #fff; border: 1px solid var(--grey-mid); border-radius: var(--radius-lg);
+  transition: var(--transition);
+}
+.why-card:hover { border-color: var(--primary); transform: translateY(-4px); box-shadow: var(--shadow-hover); }
+.why-icon { font-size: 2.2rem; margin-bottom: 16px; }
+.why-card h3 { font-size: 1rem; margin-bottom: 8px; }
+.why-card p { font-size: 0.85rem; color: var(--grey-text); }
+
+/* ===== PRICING ===== */
+.pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 48px; }
+.pricing-card {
+  background: #fff; border: 2px solid var(--grey-mid); border-radius: var(--radius-lg);
+  padding: 40px 32px; transition: var(--transition); position: relative;
+}
+.pricing-card.featured {
+  border-color: var(--primary); box-shadow: 0 12px 40px rgba(59,175,202,0.18);
+  transform: translateY(-8px);
+}
+.pricing-badge {
+  position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+  background: var(--primary); color: #fff; border-radius: 100px;
+  padding: 4px 18px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+}
+.pricing-tier { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--grey-text); margin-bottom: 12px; }
+.pricing-price { font-size: 3rem; font-weight: 800; color: var(--secondary); line-height: 1; }
+.pricing-price sup { font-size: 1.4rem; vertical-align: top; margin-top: 8px; }
+.pricing-price sub { font-size: 0.9rem; font-weight: 500; color: var(--grey-text); }
+.pricing-desc { color: var(--grey-text); font-size: 0.88rem; margin: 12px 0 28px; }
+.pricing-features { margin-bottom: 32px; }
+.pricing-feature {
+  display: flex; gap: 10px; align-items: flex-start;
+  font-size: 0.88rem; color: var(--text); padding: 8px 0;
+  border-bottom: 1px solid var(--grey-light);
+}
+.pricing-feature:last-child { border-bottom: none; }
+.pricing-feature .check { color: var(--primary); flex-shrink: 0; font-weight: 700; }
+.pricing-card .btn { width: 100%; justify-content: center; }
+
+/* ===== TESTIMONIALS ===== */
+.testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 48px; }
+.testi-card {
+  background: #fff; border: 1px solid var(--grey-mid); border-radius: var(--radius-lg);
+  padding: 32px 28px; transition: var(--transition);
+}
+.testi-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px); }
+.testi-stars { color: #f59e0b; font-size: 0.9rem; margin-bottom: 16px; letter-spacing: 2px; }
+.testi-text { font-size: 0.92rem; color: var(--grey-text); line-height: 1.75; margin-bottom: 20px; font-style: italic; }
+.testi-author { display: flex; align-items: center; gap: 12px; }
+.testi-avatar {
+  width: 42px; height: 42px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; color: #fff; font-size: 0.9rem; flex-shrink: 0;
+}
+.testi-name { font-weight: 600; font-size: 0.9rem; }
+.testi-role { font-size: 0.78rem; color: var(--grey-text); }
+
+/* ===== CTA SECTION ===== */
+.cta-section {
+  background: var(--secondary); color: #fff; text-align: center;
+  padding: 90px 0; position: relative; overflow: hidden;
+}
+.cta-section::before {
+  content: ''; position: absolute; top: -100px; left: 50%; transform: translateX(-50%);
+  width: 600px; height: 600px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(59,175,202,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+.cta-section h2 { color: #fff; margin-bottom: 16px; }
+.cta-section .lead { color: rgba(255,255,255,0.7); margin-bottom: 36px; }
+.cta-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+
+/* ===== ABOUT PAGE ===== */
+.about-hero { background: var(--grey-light); padding: 120px 0 80px; }
+.about-hero-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px; align-items: center; }
+.about-avatar-wrap {
+  background: var(--secondary); border-radius: var(--radius-lg); padding: 48px;
+  text-align: center; color: #fff;
+}
+.about-avatar-big {
+  width: 120px; height: 120px; border-radius: 50%; margin: 0 auto 20px;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 3rem; font-weight: 700; color: #fff; font-family: var(--font-display);
+}
+.about-card-stat { display: flex; gap: 32px; justify-content: center; margin-top: 28px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.15); }
+.about-card-stat div { text-align: center; }
+.about-card-stat strong { display: block; font-size: 1.6rem; color: var(--primary); }
+.about-card-stat span { font-size: 0.78rem; color: rgba(255,255,255,0.6); }
+.philosophy-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 48px; }
+.philosophy-card {
+  border-left: 3px solid var(--primary); padding: 24px 24px 24px 28px;
+  background: #fff; border-radius: 0 var(--radius) var(--radius) 0;
+}
+.philosophy-card h4 { margin-bottom: 8px; }
+.philosophy-card p { font-size: 0.88rem; color: var(--grey-text); }
+.industries { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.industry-tag {
+  background: rgba(59,175,202,0.08); border: 1px solid rgba(59,175,202,0.2);
+  border-radius: 100px; padding: 7px 18px; font-size: 0.82rem; font-weight: 600; color: var(--primary);
+}
+
+/* ===== SERVICES PAGE ===== */
+.services-page-hero { padding: 120px 0 60px; background: var(--grey-light); }
+.service-detail {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start;
+  padding: 70px 0; border-bottom: 1px solid var(--grey-mid);
+}
+.service-detail:last-child { border-bottom: none; }
+.service-detail.reverse { direction: rtl; }
+.service-detail.reverse > * { direction: ltr; }
+.service-detail-icon {
+  width: 64px; height: 64px; border-radius: var(--radius); font-size: 1.8rem;
+  background: rgba(59,175,202,0.1); display: flex; align-items: center; justify-content: center;
+  margin-bottom: 24px;
+}
+.service-outcomes { margin: 24px 0; }
+.service-outcomes li {
+  padding: 10px 0; display: flex; gap: 12px; align-items: flex-start;
+  border-bottom: 1px solid var(--grey-light); font-size: 0.92rem;
+}
+.service-outcomes li:last-child { border-bottom: none; }
+.service-outcomes .bullet { color: var(--primary); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+.service-visual {
+  background: var(--grey-light); border-radius: var(--radius-lg); padding: 40px;
+  height: 320px; display: flex; align-items: center; justify-content: center;
+  font-size: 5rem; flex-direction: column; gap: 16px;
+}
+.service-visual span { font-size: 1.1rem; font-weight: 600; color: var(--grey-text); font-family: var(--font-main); }
+
+/* ===== PACKAGES PAGE ===== */
+.packages-hero { padding: 120px 0 60px; background: var(--grey-light); }
+.add-ons { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 40px; }
+.addon-card {
+  background: #fff; border: 1px solid var(--grey-mid); border-radius: var(--radius-lg);
+  padding: 28px 24px;
+}
+.addon-card h4 { margin-bottom: 8px; }
+.addon-card p { font-size: 0.88rem; color: var(--grey-text); }
+.addon-price { color: var(--primary); font-weight: 700; font-size: 0.9rem; margin-top: 12px; }
+
+/* ===== EVENTS PAGE ===== */
+.events-hero { padding: 120px 0 60px; background: var(--grey-light); }
+.events-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 28px; margin-top: 48px; }
+.event-card {
+  background: #fff; border: 1px solid var(--grey-mid); border-radius: var(--radius-lg);
+  overflow: hidden; transition: var(--transition);
+}
+.event-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-4px); }
+.event-header {
+  padding: 28px 28px 20px; background: var(--grey-light);
+  display: flex; gap: 20px; align-items: flex-start;
+}
+.event-date {
+  background: var(--primary); color: #fff; border-radius: var(--radius);
+  padding: 10px 14px; text-align: center; flex-shrink: 0; min-width: 60px;
+}
+.event-date strong { display: block; font-size: 1.5rem; line-height: 1; }
+.event-date span { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.event-type {
+  display: inline-block; background: rgba(59,175,202,0.1); color: var(--primary);
+  border-radius: 100px; padding: 3px 10px; font-size: 0.72rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px;
+}
+.event-body { padding: 20px 28px 28px; }
+.event-body p { font-size: 0.88rem; color: var(--grey-text); margin-bottom: 16px; }
+.event-meta { display: flex; gap: 20px; flex-wrap: wrap; }
+.event-meta-item { font-size: 0.8rem; color: var(--grey-text); display: flex; gap: 5px; align-items: center; }
+.event-meta-item strong { color: var(--text); }
+
+/* ===== TESTIMONIALS PAGE ===== */
+.testi-hero { padding: 120px 0 60px; background: var(--grey-light); }
+.testi-page-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 28px; margin-top: 48px; }
+.testi-card-lg {
+  background: #fff; border: 1px solid var(--grey-mid); border-radius: var(--radius-lg);
+  padding: 36px 32px; transition: var(--transition);
+}
+.testi-card-lg:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px); }
+
+/* ===== FAQ PAGE ===== */
+.faq-hero { padding: 120px 0 60px; background: var(--grey-light); }
+.faq-list { margin-top: 48px; max-width: 760px; margin-left: auto; margin-right: auto; }
+.faq-item {
+  border: 1px solid var(--grey-mid); border-radius: var(--radius-lg);
+  margin-bottom: 12px; overflow: hidden; transition: var(--transition);
+}
+.faq-item.open { border-color: var(--primary); }
+.faq-q {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 22px 28px; cursor: pointer; font-weight: 600; font-size: 0.98rem;
+  user-select: none; background: #fff; transition: var(--transition);
+}
+.faq-q:hover { background: var(--grey-light); }
+.faq-item.open .faq-q { background: rgba(59,175,202,0.04); }
+.faq-toggle { font-size: 1.4rem; color: var(--primary); flex-shrink: 0; transition: transform 0.3s; }
+.faq-item.open .faq-toggle { transform: rotate(45deg); }
+.faq-a {
+  display: none; padding: 0 28px 24px; font-size: 0.92rem; color: var(--grey-text); line-height: 1.8;
+}
+.faq-item.open .faq-a { display: block; }
+
+/* ===== CONTACT PAGE ===== */
+.contact-hero { padding: 120px 0 60px; background: var(--grey-light); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 60px; margin-top: 48px; align-items: start; }
+.contact-info-item {
+  display: flex; gap: 16px; align-items: flex-start; margin-bottom: 28px;
+}
+.contact-info-icon {
+  width: 46px; height: 46px; border-radius: var(--radius); flex-shrink: 0;
+  background: rgba(59,175,202,0.1); display: flex; align-items: center; justify-content: center; font-size: 1.2rem;
+}
+.contact-info-item h4 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--grey-text); margin-bottom: 4px; }
+.contact-info-item p { font-size: 0.95rem; font-weight: 500; }
+.contact-form { background: #fff; border: 1px solid var(--grey-mid); border-radius: var(--radius-lg); padding: 40px; }
+.form-group { margin-bottom: 20px; }
+.form-label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 7px; color: var(--secondary); }
+.form-input {
+  width: 100%; padding: 12px 16px; border: 1.5px solid var(--grey-mid);
+  border-radius: var(--radius); font-family: var(--font-main); font-size: 0.92rem;
+  transition: var(--transition); background: #fff; color: var(--text); outline: none;
+}
+.form-input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(59,175,202,0.12); }
+.form-input::placeholder { color: #b0b7c3; }
+textarea.form-input { resize: vertical; min-height: 130px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-submit { width: 100%; justify-content: center; margin-top: 8px; }
+
+/* ===== 404 PAGE ===== */
+.page-404 { display: flex; align-items: center; justify-content: center; min-height: 100vh; text-align: center; background: var(--grey-light); }
+.page-404-inner { max-width: 480px; padding: 60px 24px; }
+.page-404 .num-big { font-size: 8rem; font-weight: 800; color: var(--grey-mid); line-height: 1; font-family: var(--font-display); }
+.page-404 h2 { margin-bottom: 12px; }
+.page-404 p { color: var(--grey-text); margin-bottom: 32px; }
+
+/* ===== PAGE HERO (generic) ===== */
+.page-hero { padding: 120px 0 60px; background: var(--grey-light); }
+.page-hero h1 { margin-bottom: 16px; }
+.page-hero .lead { max-width: 560px; }
+
+/* ===== NEWSLETTER ===== */
+.newsletter { background: var(--primary); padding: 70px 0; }
+.newsletter-inner { display: flex; gap: 48px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.newsletter h2 { color: #fff; font-size: 1.8rem; }
+.newsletter p { color: rgba(255,255,255,0.8); font-size: 0.92rem; margin-top: 6px; }
+.newsletter-form { display: flex; gap: 12px; flex: 1; max-width: 480px; min-width: 280px; }
+.newsletter-form input {
+  flex: 1; padding: 13px 18px; border-radius: var(--radius);
+  border: none; outline: none; font-family: var(--font-main); font-size: 0.92rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.newsletter-form button {
+  padding: 13px 26px; background: var(--secondary); color: #fff;
+  border: none; border-radius: var(--radius); font-family: var(--font-main);
+  font-weight: 600; cursor: pointer; white-space: nowrap; transition: var(--transition);
+  font-size: 0.88rem;
+}
+.newsletter-form button:hover { background: #111827; }
+
+/* ===== FOOTER ===== */
+footer {
+  background: var(--secondary); color: rgba(255,255,255,0.75); padding: 70px 0 0;
+}
+.footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 40px; }
+.footer-brand .logo { color: #fff; margin-bottom: 16px; }
+.footer-brand p { font-size: 0.88rem; line-height: 1.8; color: rgba(255,255,255,0.6); max-width: 240px; }
+.footer-social { display: flex; gap: 10px; margin-top: 20px; }
+.footer-social a {
+  width: 36px; height: 36px; border-radius: var(--radius); background: rgba(255,255,255,0.08);
+  display: flex; align-items: center; justify-content: center; font-size: 0.85rem;
+  transition: var(--transition); color: rgba(255,255,255,0.7);
+}
+.footer-social a:hover { background: var(--primary); color: #fff; }
+.footer-col h5 { color: #fff; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 18px; }
+.footer-col ul li { margin-bottom: 10px; }
+.footer-col ul li a { font-size: 0.88rem; color: rgba(255,255,255,0.6); transition: var(--transition); }
+.footer-col ul li a:hover { color: var(--primary); }
+.footer-bottom {
+  margin-top: 60px; padding: 22px 0;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 0.82rem; color: rgba(255,255,255,0.4);
+  flex-wrap: wrap; gap: 12px;
+}
+
+/* ===== TOAST ===== */
+.toast {
+  position: fixed; bottom: 30px; right: 30px; z-index: 9999;
+  background: var(--secondary); color: #fff;
+  padding: 14px 24px; border-radius: var(--radius);
+  font-size: 0.9rem; font-weight: 500;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  transform: translateY(80px); opacity: 0; transition: all 0.4s ease;
+  display: flex; align-items: center; gap: 10px;
+}
+.toast.show { transform: translateY(0); opacity: 1; }
+.toast .toast-icon { color: var(--primary); }
+
+/* ===== DIVIDER ===== */
+.divider { width: 60px; height: 3px; background: var(--primary); border-radius: 2px; margin: 20px 0 32px; }
+.divider-center { margin: 20px auto 32px; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .hero-grid, .about-strip, .about-hero-grid { grid-template-columns: 1fr; gap: 48px; }
+  .hero { padding: 130px 0 80px; }
+  .hero-visual { display: none; }
+  .why-grid { grid-template-columns: repeat(2,1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .service-detail { grid-template-columns: 1fr; gap: 32px; }
+  .service-detail.reverse { direction: ltr; }
+}
+@media (max-width: 768px) {
+  .nav-links, .nav-cta { display: none; }
+  .hamburger { display: flex; }
+  .services-overview-grid, .offer-grid, .pricing-grid, .testi-grid, .philosophy-grid, .events-grid, .testi-page-grid, .contact-grid { grid-template-columns: 1fr; }
+  .add-ons { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .hero-stats { flex-wrap: wrap; gap: 20px; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+  .newsletter-inner { flex-direction: column; gap: 24px; }
+  .newsletter-form { max-width: 100%; width: 100%; }
+  .form-row { grid-template-columns: 1fr; }
+  .why-grid { grid-template-columns: 1fr 1fr; }
+  .pricing-card.featured { transform: none; }
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.7rem; }
+  .section { padding: 60px 0; }
+  .about-card-stat { gap: 20px; }
+}
+@media (max-width: 480px) {
+  .why-grid { grid-template-columns: 1fr; }
+  .hero-btns { flex-direction: column; }
+  .cta-btns { flex-direction: column; align-items: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="main-header">
+  <div class="container">
+    <nav class="nav-inner">
+      <div class="logo" onclick="showPage('home')" style="cursor:pointer;">
+        Salim Rahman
+        <span>Corporate Performance Coach</span>
+      </div>
+      <div class="nav-links" id="nav-links">
+        <a href="#" onclick="showPage('home')" class="active" data-page="home">Home</a>
+        <a href="#" onclick="showPage('about')" data-page="about">About</a>
+        <a href="#" onclick="showPage('services')" data-page="services">Services</a>
+        <a href="#" onclick="showPage('packages')" data-page="packages">Corporate Programs</a>
+        <a href="#" onclick="showPage('events')" data-page="events">Events</a>
+        <a href="#" onclick="showPage('faq')" data-page="faq">Resources</a>
+        <a href="#" onclick="showPage('contact')" data-page="contact">Contact</a>
+      </div>
+      <button class="btn btn-primary nav-cta" onclick="showPage('contact')">Get in Touch</button>
+      <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobile-nav">
+  <a href="#" onclick="showPage('home');closeMenu()">Home</a>
+  <a href="#" onclick="showPage('about');closeMenu()">About</a>
+  <a href="#" onclick="showPage('services');closeMenu()">Services</a>
+  <a href="#" onclick="showPage('packages');closeMenu()">Corporate Programs</a>
+  <a href="#" onclick="showPage('events');closeMenu()">Events</a>
+  <a href="#" onclick="showPage('testimonials');closeMenu()">Testimonials</a>
+  <a href="#" onclick="showPage('faq');closeMenu()">FAQ</a>
+  <a href="#" onclick="showPage('contact');closeMenu()">Contact</a>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <span class="toast-icon">✓</span>
+  <span id="toast-msg">Message sent successfully!</span>
+</div>
+
+<!-- ======================== HOME PAGE ======================== -->
+<div id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-badge anim-fadeup">18 Years of Corporate Experience</div>
+          <h1 class="anim-fadeup anim-delay-1">
+            I Help Leaders Build <em>High-Performance</em> Teams That Deliver.
+          </h1>
+          <p class="lead anim-fadeup anim-delay-2">
+            I'm Salim Rahman — a Corporate Performance Coach working with executives, managers, and growing organizations across the globe. My work is practical, structured, and built around real results.
+          </p>
+          <div class="hero-btns anim-fadeup anim-delay-3">
+            <button class="btn btn-primary btn-lg" onclick="showPage('packages')">Explore Programs</button>
+            <button class="btn btn-outline btn-lg" onclick="showPage('about')">My Story</button>
+          </div>
+          <div class="hero-stats anim-fadeup anim-delay-4">
+            <div class="hero-stat">
+              <strong>18+</strong>
+              <span>Years Experience</span>
+            </div>
+            <div class="hero-stat">
+              <strong>2,000+</strong>
+              <span>Companies Served</span>
+            </div>
+            <div class="hero-stat">
+              <strong>40+</strong>
+              <span>Countries</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card-main anim-fadeup anim-delay-2">
+            <div class="avatar">SR</div>
+            <h3>Salim Rahman</h3>
+            <div class="role">Corporate Performance Coach</div>
+            <div class="tag-list">
+              <span class="tag">Leadership Development</span>
+              <span class="tag">Team Performance</span>
+              <span class="tag">Executive Coaching</span>
+              <span class="tag">Operational Efficiency</span>
+            </div>
+            <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="showPage('contact')">Book a Consultation</button>
+          </div>
+          <div class="hero-floating">
+            <div class="icon">🏆</div>
+            <div>
+              <strong>Top-Rated Coach</strong>
+              <span>Global Recognition 2024</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUSTED BY -->
+  <section class="trusted">
+    <div class="container">
+      <div class="trusted-inner">
+        <div class="trusted-label">Trusted by teams at</div>
+        <div class="trusted-logos">
+          <div class="trusted-logo">Pinnacle</div>
+          <div class="trusted-logo">Axiom Group</div>
+          <div class="trusted-logo">Lustrify</div>
+          <div class="trusted-logo">Orbis Capital</div>
+          <div class="trusted-logo">Vertex Co.</div>
+          <div class="trusted-logo">NorthBridge</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES OVERVIEW -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-label" style="justify-content:center;">What I Do</div>
+        <h2>Three Ways I Work <span class="text-primary">With You</span></h2>
+        <div class="divider divider-center"></div>
+        <p class="lead" style="max-width:560px;margin:0 auto;">Whether you need hands-on coaching, strategic consulting, or advisory support, I bring structure and accountability to every engagement.</p>
+      </div>
+      <div class="services-overview-grid">
+        <div class="service-card-main reveal anim-delay-1">
+          <div class="service-icon">🎯</div>
+          <h3>Coaching</h3>
+          <p>One-on-one and group coaching sessions designed to sharpen leadership clarity, resolve communication gaps, and build confidence in high-stakes environments.</p>
+        </div>
+        <div class="service-card-main reveal anim-delay-2">
+          <div class="service-icon">📊</div>
+          <h3>Consulting</h3>
+          <p>Organizational performance consulting where I work directly with your leadership team to identify structural inefficiencies and build lasting accountability systems.</p>
+        </div>
+        <div class="service-card-main reveal anim-delay-3">
+          <div class="service-icon">💡</div>
+          <h3>Advisory</h3>
+          <p>Retained advisory support for growing companies. I serve as a trusted thinking partner — available when decisions are complex and clarity matters most.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="about-strip">
+        <div class="about-strip-visual reveal">
+          <div class="about-box">
+            <p>I didn't build my practice around theory. I built it around working alongside executives under real pressure, helping them lead with clarity instead of reacting with noise. Every tool I use has been tested inside real organizations.</p>
+            <div class="attribution">— Salim Rahman</div>
+          </div>
+          <div class="skill-bars" style="margin-top:28px;">
+            <div class="skill-bar">
+              <div class="skill-bar-label"><span>Business Strategy</span><span>94%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width:94%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-label"><span>Leadership Development</span><span>97%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width:97%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-label"><span>Operational Management</span><span>89%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width:89%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-label"><span>Organizational Performance</span><span>92%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width:92%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal anim-delay-2">
+          <div class="section-label">About Me</div>
+          <h2>I Strengthen Leadership and <span class="text-primary">Elevate Team Performance</span></h2>
+          <div class="divider"></div>
+          <p class="lead">For over 18 years, I've partnered with corporate leaders and executive teams to turn leadership challenges into competitive advantages. My approach is grounded in practical frameworks — not motivational fluff.</p>
+          <p class="lead" style="margin-top:16px;">I work directly with your team to create clarity, build accountability, and drive measurable performance improvements that stick well after our engagement ends.</p>
+          <button class="btn btn-primary" style="margin-top:32px;" onclick="showPage('about')">Learn More About Me →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT I OFFER -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-label" style="justify-content:center;">Services</div>
+        <h2>What I <span class="text-primary">Offer</span></h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="offer-grid">
+        <div class="offer-card reveal anim-delay-1">
+          <div class="num">01</div>
+          <h3>Executive Leadership Coaching</h3>
+          <p>One-on-one sessions that focus on decision-making clarity, executive presence, and leadership effectiveness under pressure.</p>
+        </div>
+        <div class="offer-card reveal anim-delay-2">
+          <div class="num">02</div>
+          <h3>Team Performance Programs</h3>
+          <p>Structured programs that align your team around shared goals, clear roles, and consistent communication standards.</p>
+        </div>
+        <div class="offer-card reveal anim-delay-3">
+          <div class="num">03</div>
+          <h3>Corporate Training</h3>
+          <p>Workshop-style training sessions for corporate teams — covering leadership, communication, and performance management.</p>
+        </div>
+        <div class="offer-card reveal anim-delay-1">
+          <div class="num">04</div>
+          <h3>Online Courses</h3>
+          <p>Self-paced online learning programs built for busy professionals who want to sharpen leadership and management skills independently.</p>
+        </div>
+        <div class="offer-card reveal anim-delay-2">
+          <div class="num">05</div>
+          <h3>Certification Programs</h3>
+          <p>Accredited programs for coaches, managers, and HR professionals looking to formalize their leadership development credentials.</p>
+        </div>
+        <div class="offer-card reveal anim-delay-3">
+          <div class="num">06</div>
+          <h3>Community & Peer Learning</h3>
+          <p>Access to a curated community of corporate leaders — with monthly live sessions, peer discussions, and exclusive resources.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE ME -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-label" style="justify-content:center;">Why Work With Me</div>
+        <h2>More Than <span class="text-primary">10 Years</span> of Corporate Performance Coaching</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal anim-delay-1">
+          <div class="why-icon">🎓</div>
+          <h3>Certified Coaches</h3>
+          <p>Every program is backed by internationally recognized coaching credentials and ongoing professional development.</p>
+        </div>
+        <div class="why-card reveal anim-delay-2">
+          <div class="why-icon">📘</div>
+          <h3>The Best Curriculum</h3>
+          <p>My curriculum is built from real corporate experience — not academic theory or recycled frameworks.</p>
+        </div>
+        <div class="why-card reveal anim-delay-3">
+          <div class="why-icon">🤝</div>
+          <h3>Trusted Team</h3>
+          <p>Over 2,000 organizations worldwide have relied on my work to develop stronger leadership at every level.</p>
+        </div>
+        <div class="why-card reveal anim-delay-4">
+          <div class="why-icon">🕐</div>
+          <h3>24/7 Premium Support</h3>
+          <p>Premium clients get access to ongoing support, resources, and direct communication between sessions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING PREVIEW -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-label" style="justify-content:center;">Pricing</div>
+        <h2>Get Personalized Coaching to <span class="text-primary">Improve Performance</span></h2>
+        <div class="divider divider-center"></div>
+        <p class="lead" style="max-width:520px;margin:0 auto;">Choose the package that fits your goals. All programs are structured, results-driven, and delivered with full accountability.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card reveal anim-delay-1">
+          <div class="pricing-tier">Basic</div>
+          <div class="pricing-price"><sup>$</sup>79<sub>/mo</sub></div>
+          <p class="pricing-desc">A solid starting point for individual leaders looking to build practical skills and gain clarity on their leadership approach.</p>
+          <div class="pricing-features">
+            <div class="pricing-feature"><span class="check">✓</span> 2 one-on-one coaching sessions/month</div>
+            <div class="pricing-feature"><span class="check">✓</span> Access to core resource library</div>
+            <div class="pricing-feature"><span class="check">✓</span> Email support between sessions</div>
+            <div class="pricing-feature"><span class="check">✓</span> Monthly group Q&A call</div>
+            <div class="pricing-feature"><span class="check">✓</span> Leadership assessment tool</div>
+          </div>
+          <button class="btn btn-outline" onclick="showPage('contact')">Get Started</button>
+        </div>
+        <div class="pricing-card featured reveal anim-delay-2">
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-tier">Premium</div>
+          <div class="pricing-price"><sup>$</sup>99<sub>/mo</sub></div>
+          <p class="pricing-desc">Designed for managers and team leads who want to drive measurable team performance improvements with consistent support.</p>
+          <div class="pricing-features">
+            <div class="pricing-feature"><span class="check">✓</span> 4 one-on-one coaching sessions/month</div>
+            <div class="pricing-feature"><span class="check">✓</span> Team performance review & strategy</div>
+            <div class="pricing-feature"><span class="check">✓</span> Priority email + messaging support</div>
+            <div class="pricing-feature"><span class="check">✓</span> Full course library access</div>
+            <div class="pricing-feature"><span class="check">✓</span> Accountability tracking tools</div>
+            <div class="pricing-feature"><span class="check">✓</span> Bi-weekly group leadership workshops</div>
+          </div>
+          <button class="btn btn-primary" onclick="showPage('contact')">Get Started</button>
+        </div>
+        <div class="pricing-card reveal anim-delay-3">
+          <div class="pricing-tier">Elite</div>
+          <div class="pricing-price"><sup>$</sup>129<sub>/mo</sub></div>
+          <p class="pricing-desc">A comprehensive program for executives and growing organizations that need strategic coaching paired with organizational consulting.</p>
+          <div class="pricing-features">
+            <div class="pricing-feature"><span class="check">✓</span> Unlimited coaching sessions</div>
+            <div class="pricing-feature"><span class="check">✓</span> Organizational performance audit</div>
+            <div class="pricing-feature"><span class="check">✓</span> Custom team development plan</div>
+            <div class="pricing-feature"><span class="check">✓</span> 24/7 priority support access</div>
+            <div class="pricing-feature"><span class="check">✓</span> Quarterly executive strategy day</div>
+            <div class="pricing-feature"><span class="check">✓</span> Advisory retainer option available</div>
+          </div>
+          <button class="btn btn-outline" onclick="showPage('contact')">Get Started</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS PREVIEW -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-label" style="justify-content:center;">Testimonials</div>
+        <h2>What My <span class="text-primary">Clients Say</span></h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card reveal anim-delay-1">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Working with Salim completely shifted how I approach leadership decisions. I stopped reacting and started leading with intention. The structure he brought to our team was exactly what we needed."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">JM</div>
+            <div>
+              <div class="testi-name">James Mitchell</div>
+              <div class="testi-role">VP of Operations, Pinnacle Corp</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal anim-delay-2">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Salim's coaching helped me close the gap between where I was as a manager and where I needed to be. Within three months, my team's output improved noticeably and our communication issues were largely resolved."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">RA</div>
+            <div>
+              <div class="testi-name">Rachel Adeyemi</div>
+              <div class="testi-role">Director of People, Axiom Group</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal anim-delay-3">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"I've hired consultants before. What sets Salim apart is his ability to diagnose the real issue — not just the visible symptoms. He asked the right questions before offering any solutions."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">TK</div>
+            <div>
+              <div class="testi-name">Thomas Kruger</div>
+              <div class="testi-role">CEO, Vertex Co.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:36px;">
+        <button class="btn btn-outline" onclick="showPage('testimonials')">Read All Testimonials →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="section-label" style="justify-content:center;color:var(--primary);">Start Today</div>
+      <h2 class="reveal">Join My Corporate Coaching Program<br>and Start Seeing Results</h2>
+      <p class="lead reveal anim-delay-1">I work with leaders who are serious about building better teams and a clearer path forward. If that's you, I'd like to talk.</p>
+      <div class="cta-btns reveal anim-delay-2">
+        <button class="btn btn-primary btn-lg" onclick="showPage('contact')">Book a Free Consultation</button>
+        <button class="btn btn-white btn-lg" onclick="showPage('packages')">View Programs</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+<!-- END HOME -->
+
+<!-- ======================== ABOUT PAGE ======================== -->
+<div id="page-about" class="page">
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-label">About Me</div>
+      <h1>I Built a Practice Around <span class="text-primary">Real Results</span></h1>
+      <div class="divider"></div>
+      <p class="lead">Not theory. Not motivational content. Real, structured coaching built on 18 years working inside organizations that needed to perform under pressure.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="about-hero-grid">
+        <div class="about-avatar-wrap reveal">
+          <div class="about-avatar-big">SR</div>
+          <h3 style="color:#fff;margin-bottom:4px;">Salim Rahman</h3>
+          <p style="color:var(--primary);font-size:0.88rem;font-weight:600;margin-bottom:16px;">Corporate Performance Coach</p>
+          <p style="color:rgba(255,255,255,0.65);font-size:0.85rem;">Chicago, Illinois, USA</p>
+          <div class="about-card-stat">
+            <div><strong>18+</strong><span>Years</span></div>
+            <div><strong>2,000+</strong><span>Companies</span></div>
+            <div><strong>40+</strong><span>Countries</span></div>
+          </div>
+        </div>
+        <div class="reveal anim-delay-2">
+          <div class="section-label">My Story</div>
+          <h2>Why I Do This Work</h2>
+          <div class="divider"></div>
+          <p class="lead">I started my career inside corporate environments — in operations, then strategy, then leadership. Over time I noticed a pattern: organizations didn't fail because of bad strategy. They failed because of unclear leadership, poor communication, and teams that didn't trust each other.</p>
+          <p class="lead">That insight drove me to transition into coaching. I wanted to work at the root of the problem, not at the surface. Since then, I've spent 18 years helping executives, managers, and growing teams develop the clarity and habits that drive real performance.</p>
+          <p class="lead">My coaching isn't about feeling better. It's about leading better — and building organizations that actually function the way they're supposed to.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-label" style="justify-content:center;">My Philosophy</div>
+        <h2>How I <span class="text-primary">Think About Coaching</span></h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="philosophy-grid">
+        <div class="philosophy-card reveal anim-delay-1">
+          <h4>Clarity Before Action</h4>
+          <p>Most leadership problems are clarity problems. Before we implement anything, I help leaders get clear on what they actually want and why.</p>
+        </div>
+        <div class="philosophy-card reveal anim-delay-2">
+          <h4>Accountability is the Engine</h4>
+          <p>Goals without accountability structures are just good intentions. Every engagement I run includes systems that make follow-through the default, not the exception.</p>
+        </div>
+        <div class="philosophy-card reveal anim-delay-3">
+          <h4>Practical Over Perfect</h4>
+          <p>I don't deal in perfect frameworks. I deal in practical ones — tools that work in messy, real-world environments with real people and real pressure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-label" style="justify-content:center;">Experience</div>
+        <h2>Industries I've <span class="text-primary">Worked With</span></h2>
+        <div class="divider divider-center"></div>
+        <p class="lead" style="max-width:560px;margin:0 auto 32px;">I've built coaching programs and consulting engagements across a wide range of corporate sectors. This breadth gives me perspective that single-industry coaches rarely develop.</p>
+      </div>
+      <div class="industries reveal">
+        <span class="industry-tag">Financial Services</span>
+        <span class="industry-tag">Technology & SaaS</span>
+        <span class="industry-tag">Healthcare Management</span>
+        <span class="industry-tag">Manufacturing & Operations</span>
+        <span class="industry-tag">Professional Services</span>
+        <span class="industry-tag">Retail & FMCG</span>
+        <span class="industry-tag">Logistics & Supply Chain</span>
+        <span class="industry-tag">Energy & Utilities</span>
+        <span class="industry-tag">Real Estate</span>
+        <span class="industry-tag">Media & Communications</span>
+        <span class="industry-tag">Government & Public Sector</span>
+        <span class="industry-tag">Non-Profit Leadership</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="reveal">Ready to Work Together?</h2>
+      <p class="lead reveal anim-delay-1">I take on a limited number of clients each quarter to ensure quality. If you're ready to invest in your leadership, let's start with a conversation.</p>
+      <div class="cta-btns reveal anim-delay-2">
+        <button class="btn btn-primary btn-lg" onclick="showPage('contact')">Get in Touch</button>
+        <button class="btn btn-white btn-lg" onclick="showPage('services')">View Services</button>
+      </div>
+    </div>
+  </section>
+</div>
+<!-- END ABOUT -->
+
+<!-- ======================== SERVICES PAGE ======================== -->
+<div id="page-services" class="page">
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-label">Services</div>
+      <h1>How I Work <span class="text-primary">With Organizations</span></h1>
+      <div class="divider"></div>
+      <p class="lead">Every engagement I run is built around your specific context — your team, your challenges, your goals. Here's what I offer and what you can expect.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="service-detail reveal">
+        <div>
+          <div class="service-detail-icon">🎯</div>
+          <div class="section-label">Service 01</div>
+          <h2>Executive Leadership <span class="text-primary">Coaching</span></h2>
+          <div class="divider"></div>
+          <p class="lead">I work one-on-one with senior leaders to build clarity, sharpen decision-making, and develop the kind of executive presence that earns genuine respect from their teams.</p>
+          <p class="lead">This isn't motivational coaching. It's structured, honest, and focused on what needs to change for you to lead more effectively.</p>
+          <ul class="service-outcomes">
+            <li><span class="bullet">→</span> Clearer decision-making processes under pressure</li>
+            <li><span class="bullet">→</span> Stronger executive communication and influence</li>
+            <li><span class="bullet">→</span> Reduced reactive behavior, increased strategic thinking</li>
+            <li><span class="bullet">→</span> Defined leadership identity and personal brand</li>
+            <li><span class="bullet">→</span> Better delegation and empowerment of direct reports</li>
+          </ul>
+          <button class="btn btn-primary" style="margin-top:16px;" onclick="showPage('contact')">Enquire About This Service</button>
+        </div>
+        <div class="service-visual reveal anim-delay-2">🎯<span>Executive Leadership Coaching</span></div>
+      </div>
+
+      <div class="service-detail reverse reveal">
+        <div>
+          <div class="service-detail-icon">👥</div>
+          <div class="section-label">Service 02</div>
+          <h2>Team Performance <span class="text-primary">Programs</span></h2>
+          <div class="divider"></div>
+          <p class="lead">I work with managers and team leads to align their teams around shared goals, clear responsibilities, and consistent communication. When a team understands what's expected and why, performance follows.</p>
+          <ul class="service-outcomes">
+            <li><span class="bullet">→</span> Team goal alignment and clarity on ownership</li>
+            <li><span class="bullet">→</span> Communication protocols that reduce friction</li>
+            <li><span class="bullet">→</span> Accountability systems that stick beyond the program</li>
+            <li><span class="bullet">→</span> Stronger manager-team trust and psychological safety</li>
+            <li><span class="bullet">→</span> Measurable output improvement within 90 days</li>
+          </ul>
+          <button class="btn btn-primary" style="margin-top:16px;" onclick="showPage('contact')">Enquire About This Service</button>
+        </div>
+        <div class="service-visual reveal anim-delay-2">👥<span>Team Performance Programs</span></div>
+      </div>
+
+      <div class="service-detail reveal">
+        <div>
+          <div class="service-detail-icon">📊</div>
+          <div class="section-label">Service 03</div>
+          <h2>Organizational <span class="text-primary">Consulting</span></h2>
+          <div class="divider"></div>
+          <p class="lead">For organizations dealing with structural inefficiencies, unclear accountability, or leadership gaps across departments, I offer deep-dive consulting that goes beyond individual coaching to address systemic issues.</p>
+          <ul class="service-outcomes">
+            <li><span class="bullet">→</span> Organizational performance audit and gap analysis</li>
+            <li><span class="bullet">→</span> Cross-departmental communication improvements</li>
+            <li><span class="bullet">→</span> Leadership capacity mapping and succession planning</li>
+            <li><span class="bullet">→</span> Performance management system design</li>
+            <li><span class="bullet">→</span> Scalable structure recommendations for growing teams</li>
+          </ul>
+          <button class="btn btn-primary" style="margin-top:16px;" onclick="showPage('contact')">Enquire About This Service</button>
+        </div>
+        <div class="service-visual reveal anim-delay-2">📊<span>Organizational Consulting</span></div>
+      </div>
+
+      <div class="service-detail reverse reveal">
+        <div>
+          <div class="service-detail-icon">💡</div>
+          <div class="section-label">Service 04</div>
+          <h2>Strategic <span class="text-primary">Advisory</span></h2>
+          <div class="divider"></div>
+          <p class="lead">I serve a small number of organizations as a retained strategic advisor. In this role, I'm available as a thinking partner for leadership decisions, growth planning, and organizational challenges as they emerge.</p>
+          <ul class="service-outcomes">
+            <li><span class="bullet">→</span> Ongoing access for leadership decision support</li>
+            <li><span class="bullet">→</span> Quarterly strategy and performance reviews</li>
+            <li><span class="bullet">→</span> Board-level advisory support when needed</li>
+            <li><span class="bullet">→</span> Crisis response and leadership continuity planning</li>
+            <li><span class="bullet">→</span> Confidential sounding board for executive leadership</li>
+          </ul>
+          <button class="btn btn-primary" style="margin-top:16px;" onclick="showPage('contact')">Enquire About This Service</button>
+        </div>
+        <div class="service-visual reveal anim-delay-2">💡<span>Strategic Advisory</span></div>
+      </div>
+
+    </div>
+  </section>
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="reveal">Not Sure Which Service Is Right for You?</h2>
+      <p class="lead reveal anim-delay-1">Book a free 30-minute discovery call. We'll figure out together what makes the most sense for your situation.</p>
+      <div class="cta-btns reveal anim-delay-2">
+        <button class="btn btn-primary btn-lg" onclick="showPage('contact')">Book a Discovery Call</button>
+      </div>
+    </div>
+  </section>
+</div>
+<!-- END SERVICES -->
+
+<!-- ======================== PACKAGES PAGE ======================== -->
+<div id="page-packages" class="page">
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-label">Corporate Programs</div>
+      <h1>Coaching Programs <span class="text-primary">Built for Results</span></h1>
+      <div class="divider"></div>
+      <p class="lead">Every package is structured around real deliverables, clear timelines, and ongoing accountability. No vague promises — just consistent work and measurable progress.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="pricing-grid">
+        <div class="pricing-card reveal anim-delay-1">
+          <div class="pricing-tier">Basic Package</div>
+          <div class="pricing-price"><sup>$</sup>79<sub>/mo</sub></div>
+          <p class="pricing-desc">Ideal for individual contributors, new managers, and professionals taking their first serious step into leadership development.</p>
+          <div class="pricing-features">
+            <div class="pricing-feature"><span class="check">✓</span> 2 individual coaching sessions per month (60 min each)</div>
+            <div class="pricing-feature"><span class="check">✓</span> Leadership self-assessment tool included</div>
+            <div class="pricing-feature"><span class="check">✓</span> Access to core resource and worksheet library</div>
+            <div class="pricing-feature"><span class="check">✓</span> Monthly group Q&A with Salim</div>
+            <div class="pricing-feature"><span class="check">✓</span> Email support (48hr response)</div>
+            <div class="pricing-feature"><span class="check">✓</span> Session summary and action plan after each call</div>
+          </div>
+          <button class="btn btn-outline" style="width:100%;justify-content:center;" onclick="showPage('contact')">Get Started</button>
+        </div>
+        <div class="pricing-card featured reveal anim-delay-2">
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-tier">Premium Package</div>
+          <div class="pricing-price"><sup>$</sup>99<sub>/mo</sub></div>
+          <p class="pricing-desc">Built for managers, team leads, and mid-level executives who need consistent coaching support and structured team performance work.</p>
+          <div class="pricing-features">
+            <div class="pricing-feature"><span class="check">✓</span> 4 individual coaching sessions per month (60 min)</div>
+            <div class="pricing-feature"><span class="check">✓</span> Team performance review (one team per quarter)</div>
+            <div class="pricing-feature"><span class="check">✓</span> Access to the full course and workshop library</div>
+            <div class="pricing-feature"><span class="check">✓</span> Bi-weekly group leadership workshops</div>
+            <div class="pricing-feature"><span class="check">✓</span> Accountability tracking dashboard access</div>
+            <div class="pricing-feature"><span class="check">✓</span> Priority email + messaging support (24hr response)</div>
+            <div class="pricing-feature"><span class="check">✓</span> 90-day leadership development plan</div>
+          </div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="showPage('contact')">Get Started</button>
+        </div>
+        <div class="pricing-card reveal anim-delay-3">
+          <div class="pricing-tier">Elite Package</div>
+          <div class="pricing-price"><sup>$</sup>129<sub>/mo</sub></div>
+          <p class="pricing-desc">Designed for senior executives and growing organizations that need comprehensive coaching, consulting, and ongoing strategic support.</p>
+          <div class="pricing-features">
+            <div class="pricing-feature"><span class="check">✓</span> Unlimited coaching sessions (as needed)</div>
+            <div class="pricing-feature"><span class="check">✓</span> Full organizational performance audit</div>
+            <div class="pricing-feature"><span class="check">✓</span> Custom leadership development program for your team</div>
+            <div class="pricing-feature"><span class="check">✓</span> Quarterly executive strategy session (half-day)</div>
+            <div class="pricing-feature"><span class="check">✓</span> 24/7 priority messaging access</div>
+            <div class="pricing-feature"><span class="check">✓</span> Advisory retainer option available</div>
+            <div class="pricing-feature"><span class="check">✓</span> VIP access to all live events and workshops</div>
+          </div>
+          <button class="btn btn-outline" style="width:100%;justify-content:center;" onclick="showPage('contact')">Get Started</button>
+        </div>
+      </div>
+
+      <div class="text-center" style="margin-top:64px;" id="addons">
+        <div class="section-label" style="justify-content:center;">Add-Ons</div>
+        <h2 class="reveal">Customize Your <span class="text-primary">Program</span></h2>
+        <div class="divider divider-center"></div>
+        <p class="lead reveal" style="max-width:520px;margin:0 auto 40px;">These add-ons are available for any package and can be included based on what your situation requires.</p>
+      </div>
+      <div class="add-ons">
+        <div class="addon-card reveal anim-delay-1">
+          <h4>Corporate Workshop Day</h4>
+          <p>A full-day facilitated workshop for your leadership team or department. Includes pre-session planning and a post-workshop action roadmap.</p>
+          <div class="addon-price">From $2,400 per day</div>
+        </div>
+        <div class="addon-card reveal anim-delay-2">
+          <h4>360° Leadership Assessment</h4>
+          <p>A structured 360-degree feedback process for a leader or management team, with a full debrief and development recommendations.</p>
+          <div class="addon-price">From $850 per leader</div>
+        </div>
+        <div class="addon-card reveal anim-delay-3">
+          <h4>Team Communication Audit</h4>
+          <p>A structured review of your team's communication patterns, meeting structures, and decision-making protocols — with a clear improvement plan.</p>
+          <div class="addon-price">From $1,200 per team</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="reveal">Have Questions Before You Choose?</h2>
+      <p class="lead reveal anim-delay-1">I'm happy to walk you through which program fits your goals best. Let's have a quick call.</p>
+      <div class="cta-btns reveal anim-delay-2">
+        <button class="btn btn-primary btn-lg" onclick="showPage('contact')">Book a Free 30-Min Call</button>
+      </div>
+    </div>
+  </section>
+</div>
+<!-- END PACKAGES -->
+
+<!-- ======================== EVENTS PAGE ======================== -->
+<div id="page-events" class="page">
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-label">Events</div>
+      <h1>Workshops, Training & <span class="text-primary">Live Sessions</span></h1>
+      <div class="divider"></div>
+      <p class="lead">I run a range of live events throughout the year — both online and on-site. These are practical, focused sessions designed for real corporate environments.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="events-grid">
+
+        <div class="event-card reveal anim-delay-1">
+          <div class="event-header">
+            <div class="event-date"><strong>14</strong><span>May</span></div>
+            <div>
+              <div class="event-type">Online</div>
+              <h3 style="font-size:1.1rem;">Leading with Clarity: A Workshop for Managers</h3>
+            </div>
+          </div>
+          <div class="event-body">
+            <p>A focused half-day workshop for managers who want to improve how they lead teams, communicate expectations, and build accountability without micromanaging.</p>
+            <div class="event-meta">
+              <div class="event-meta-item">🕐 <strong>4 hours</strong></div>
+              <div class="event-meta-item">💻 <strong>Virtual (Zoom)</strong></div>
+              <div class="event-meta-item">👥 <strong>Max 25 seats</strong></div>
+            </div>
+            <button class="btn btn-primary" style="margin-top:20px;" onclick="showPage('contact')">Reserve Your Seat</button>
+          </div>
+        </div>
+
+        <div class="event-card reveal anim-delay-2">
+          <div class="event-header">
+            <div class="event-date"><strong>22</strong><span>May</span></div>
+            <div>
+              <div class="event-type">In-Person</div>
+              <h3 style="font-size:1.1rem;">Executive Performance Summit — Chicago</h3>
+            </div>
+          </div>
+          <div class="event-body">
+            <p>A full-day event for senior leaders and executives focused on organizational performance, leadership identity, and building high-output teams. Includes lunch and networking.</p>
+            <div class="event-meta">
+              <div class="event-meta-item">🕐 <strong>Full day</strong></div>
+              <div class="event-meta-item">📍 <strong>Chicago, IL</strong></div>
+              <div class="event-meta-item">👥 <strong>Max 40 seats</strong></div>
+            </div>
+            <button class="btn btn-primary" style="margin-top:20px;" onclick="showPage('contact')">Reserve Your Seat</button>
+          </div>
+        </div>
+
+        <div class="event-card reveal anim-delay-1">
+          <div class="event-header">
+            <div class="event-date"><strong>05</strong><span>Jun</span></div>
+            <div>
+              <div class="event-type">Online</div>
+              <h3 style="font-size:1.1rem;">Communication That Drives Results — Webinar Series</h3>
+            </div>
+          </div>
+          <div class="event-body">
+            <p>A 3-part webinar series covering the communication gaps that most corporate teams face — unclear expectations, poor feedback loops, and ineffective meeting culture.</p>
+            <div class="event-meta">
+              <div class="event-meta-item">🕐 <strong>3 × 90 min</strong></div>
+              <div class="event-meta-item">💻 <strong>Virtual (Zoom)</strong></div>
+              <div class="event-meta-item">👥 <strong>Open enrollment</strong></div>
+            </div>
+            <button class="btn btn-primary" style="margin-top:20px;" onclick="showPage('contact')">Register Now</button>
+          </div>
+        </div>
+
+        <div class="event-card reveal anim-delay-2">
+          <div class="event-header">
+            <div class="event-date"><strong>18</strong><span>Jun</span></div>
+            <div>
+              <div class="event-type">Corporate</div>
+              <h3 style="font-size:1.1rem;">On-Site Corporate Training — Custom Programs</h3>
+            </div>
+          </div>
+          <div class="event-body">
+            <p>I deliver custom on-site training programs for corporate leadership teams. These are tailored to your organization's specific challenges, not generic off-the-shelf content.</p>
+            <div class="event-meta">
+              <div class="event-meta-item">🕐 <strong>1–3 days</strong></div>
+              <div class="event-meta-item">📍 <strong>Your Location</strong></div>
+              <div class="event-meta-item">👥 <strong>10–100 people</strong></div>
+            </div>
+            <button class="btn btn-primary" style="margin-top:20px;" onclick="showPage('contact')">Request a Proposal</button>
+          </div>
+        </div>
+
+        <div class="event-card reveal anim-delay-1">
+          <div class="event-header">
+            <div class="event-date"><strong>10</strong><span>Jul</span></div>
+            <div>
+              <div class="event-type">Online</div>
+              <h3 style="font-size:1.1rem;">Accountability Systems That Actually Work</h3>
+            </div>
+          </div>
+          <div class="event-body">
+            <p>A practical workshop for managers and team leads covering how to build accountability into team culture — without creating a blame-driven or surveillance-heavy environment.</p>
+            <div class="event-meta">
+              <div class="event-meta-item">🕐 <strong>3 hours</strong></div>
+              <div class="event-meta-item">💻 <strong>Virtual (Zoom)</strong></div>
+              <div class="event-meta-item">👥 <strong>Max 30 seats</strong></div>
+            </div>
+            <button class="btn btn-primary" style="margin-top:20px;" onclick="showPage('contact')">Reserve Your Seat</button>
+          </div>
+        </div>
+
+        <div class="event-card reveal anim-delay-2">
+          <div class="event-header">
+            <div class="event-date"><strong>24</strong><span>Jul</span></div>
+            <div>
+              <div class="event-type">In-Person</div>
+              <h3 style="font-size:1.1rem;">Leadership Intensive — New York City</h3>
+            </div>
+          </div>
+          <div class="event-body">
+            <p>A two-day immersive leadership program for senior managers and executives. Small group format with in-depth coaching, peer learning, and strategic planning sessions.</p>
+            <div class="event-meta">
+              <div class="event-meta-item">🕐 <strong>2 days</strong></div>
+              <div class="event-meta-item">📍 <strong>New York, NY</strong></div>
+              <div class="event-meta-item">👥 <strong>Max 16 seats</strong></div>
+            </div>
+            <button class="btn btn-primary" style="margin-top:20px;" onclick="showPage('contact')">Reserve Your Seat</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div>
+          <h2>Stay Updated on Upcoming Events</h2>
+          <p>I announce new workshops and programs to my email list first. Sign up to stay informed.</p>
+        </div>
+        <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</div>
+<!-- END EVENTS -->
+
+<!-- ======================== TESTIMONIALS PAGE ======================== -->
+<div id="page-testimonials" class="page">
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-label">Testimonials</div>
+      <h1>What Leaders Say <span class="text-primary">About Working With Me</span></h1>
+      <div class="divider"></div>
+      <p class="lead">These are real accounts from clients who went through my coaching and consulting programs. I let the results speak for themselves.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="testi-page-grid">
+
+        <div class="testi-card-lg reveal anim-delay-1">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Working with Salim completely shifted how I approach leadership decisions. I stopped reacting and started leading with intention. Within six months, my team's performance metrics improved significantly and we reduced our internal conflict rate dramatically. The structure he brought wasn't imposed — it evolved from how our team actually worked."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">JM</div>
+            <div>
+              <div class="testi-name">James Mitchell</div>
+              <div class="testi-role">VP of Operations, Pinnacle Corp</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card-lg reveal anim-delay-2">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Salim's coaching helped me close the gap between where I was as a manager and where I needed to be. My team's communication issues — which I'd been trying to fix for two years — were largely resolved within our first 90-day program. What surprised me was how practical everything was. No fluff, just tools that work."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">RA</div>
+            <div>
+              <div class="testi-name">Rachel Adeyemi</div>
+              <div class="testi-role">Director of People, Axiom Group</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card-lg reveal anim-delay-1">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"I've hired consultants before. What sets Salim apart is his ability to diagnose the real issue — not just the visible symptoms. He spent time understanding our organization before recommending anything. The organizational audit we did together revealed three structural problems we hadn't even identified as problems."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">TK</div>
+            <div>
+              <div class="testi-name">Thomas Kruger</div>
+              <div class="testi-role">CEO, Vertex Co.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card-lg reveal anim-delay-2">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"I enrolled in the Premium program expecting general coaching and instead got a genuinely tailored experience. Salim took the time to understand my specific leadership challenges and built sessions around those. My confidence as a leader has improved noticeably, and my team has noticed too."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">PN</div>
+            <div>
+              <div class="testi-name">Priya Nair</div>
+              <div class="testi-role">Head of Product, Lustrify</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card-lg reveal anim-delay-1">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Our leadership team attended the Executive Performance Summit in Chicago. It was one of the most useful days I've spent outside our office in years. Practical, honest, and relevant. Salim doesn't waste time — every session had clear takeaways and immediate application."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">DL</div>
+            <div>
+              <div class="testi-name">David Lam</div>
+              <div class="testi-role">Managing Director, NorthBridge Capital</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card-lg reveal anim-delay-2">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"As someone who was skeptical of coaching, I was surprised by how concrete and results-focused Salim's approach is. There's no vague self-improvement language. It's about identifying the specific behaviors holding your leadership back and changing them with a clear plan."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">SW</div>
+            <div>
+              <div class="testi-name">Sarah Whitmore</div>
+              <div class="testi-role">COO, Orbis Capital</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="reveal">Ready to Build Your Own Success Story?</h2>
+      <p class="lead reveal anim-delay-1">These results are real — and replicable with the right structure and support. Let's talk about what's possible for you.</p>
+      <div class="cta-btns reveal anim-delay-2">
+        <button class="btn btn-primary btn-lg" onclick="showPage('contact')">Start a Conversation</button>
+        <button class="btn btn-white btn-lg" onclick="showPage('packages')">View Programs</button>
+      </div>
+    </div>
+  </section>
+</div>
+<!-- END TESTIMONIALS -->
+
+<!-- ======================== FAQ PAGE ======================== -->
+<div id="page-faq" class="page">
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-label">FAQ</div>
+      <h1>Common Questions <span class="text-primary">Answered</span></h1>
+      <div class="divider"></div>
+      <p class="lead">These are the questions I get most often from prospective clients. I've answered them plainly so you can make an informed decision.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            What exactly do you mean by "corporate performance coaching"?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">Corporate performance coaching is structured, results-oriented coaching specifically designed for professionals operating inside organizational environments. It focuses on the behaviors, habits, and systems that drive actual performance — leadership clarity, communication, decision-making, accountability, and team effectiveness. It's distinct from life coaching or general wellness coaching in that it's entirely focused on how you perform in your professional role.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            How long does it take to see results from your coaching programs?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">Most clients begin noticing shifts in their leadership approach and team dynamics within the first 4 to 6 weeks. Measurable performance improvements — things your team and colleagues will notice — typically emerge around the 90-day mark. This depends on the depth of the challenges involved and how consistently you implement the work between sessions. I'm transparent about timelines from the start, and I don't make promises I can't back up.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            Do I need to start and end coaching at a specific time of year?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">No. You can start a coaching engagement at any point in the year. Programs run on a rolling basis, and I work with clients based on their schedule and organizational context rather than a fixed academic calendar. That said, many clients find it useful to align their program start with a new quarter or performance cycle.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            Can you work with multiple leaders inside the same organization simultaneously?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">Yes. I regularly work with leadership teams within the same organization. In fact, there are advantages to this — when multiple leaders in an organization go through coaching at the same time, the language, frameworks, and accountability expectations become shared. I also offer organizational consulting and corporate programs specifically designed for teams rather than individuals.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            How do you tailor your coaching to my specific situation?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">Every engagement starts with a structured discovery process — I gather information about your role, your team, your challenges, and your goals before our first proper coaching session. From there, sessions are built around what's actually relevant to you. I don't run scripts or use the same approach for everyone. The frameworks I use are consistent, but how I apply them depends entirely on your context.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            What is your cancellation or pause policy?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">Monthly packages can be paused or cancelled with 14 days' notice before the next billing cycle. I work with clients on flexibility when genuine circumstances arise — such as organizational restructures or personal situations. What I don't support is repeated cancellations that disrupt the continuity of the coaching work, because consistency is central to how real progress happens.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            Do you offer refunds if the coaching doesn't work for me?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">Coaching outcomes depend significantly on the engagement of the person being coached. I can't offer blanket refunds for situations where the client didn't implement the agreed work. That said, if we begin working together and it becomes clear after the first session that we're not the right fit, I'll discuss options with you fairly. My goal is never to retain a client who isn't benefiting from the work.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            Can I bring your programs into my company for our entire leadership team?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">Yes — this is one of the most effective ways to use my work. I offer custom on-site training programs, team coaching packages, and organizational consulting specifically for leadership teams inside companies. These are built around your company's specific situation, not generic content. Contact me directly to discuss a proposal tailored to your team's needs and size.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            Where are your sessions held? Do you work internationally?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">The majority of my individual coaching is delivered virtually via video call, which means I work with clients across time zones globally. For on-site corporate programs, workshops, and intensive events, I travel primarily within the US but have worked across Europe, the Middle East, and Asia-Pacific. International engagements are possible and welcome — contact me to discuss logistics.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div>
+          <h2>Get Exclusive Insights by Signing Up to My Newsletter</h2>
+          <p>Practical leadership content delivered monthly. No spam, no fluff — just useful material.</p>
+        </div>
+        <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</div>
+<!-- END FAQ -->
+
+<!-- ======================== CONTACT PAGE ======================== -->
+<div id="page-contact" class="page">
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-label">Contact</div>
+      <h1>Let's Start a <span class="text-primary">Conversation</span></h1>
+      <div class="divider"></div>
+      <p class="lead">I respond to all genuine enquiries within one business day. If you're serious about improving your leadership or your team's performance, I'd like to hear from you.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="section-label">Reach Me</div>
+          <h2 style="font-size:1.6rem;margin-bottom:24px;">Contact <span class="text-primary">Information</span></h2>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📍</div>
+            <div>
+              <h4>Office Address</h4>
+              <p>312 West Monroe Street, Suite 1800<br>Chicago, Illinois 60606, USA</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📧</div>
+            <div>
+              <h4>Email</h4>
+              <p>salim@salimrahman.com</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <p>+1 (312) 555-0182</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">🕐</div>
+            <div>
+              <h4>Office Hours</h4>
+              <p>Monday – Friday, 9:00 AM – 5:00 PM CT</p>
+            </div>
+          </div>
+
+          <div style="margin-top:32px;padding:24px;background:var(--grey-light);border-radius:var(--radius-lg);">
+            <p style="font-size:0.88rem;color:var(--grey-text);line-height:1.8;">
+              <strong style="color:var(--secondary);display:block;margin-bottom:6px;">Note on Response Time</strong>
+              I personally review all messages and respond within one business day. If your enquiry is urgent, please include that in your message and I'll prioritize accordingly.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-form reveal anim-delay-2">
+          <div class="section-label">Send a Message</div>
+          <h3 style="margin-bottom:28px;">Get in Touch</h3>
+          <form onsubmit="handleContact(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">First Name</label>
+                <input type="text" class="form-input" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Last Name</label>
+                <input type="text" class="form-input" placeholder="Smith" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-input" placeholder="john@company.com" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Company / Organization</label>
+              <input type="text" class="form-input" placeholder="Your Company Name" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">What Are You Looking For?</label>
+              <select class="form-input">
+                <option value="">Select a service...</option>
+                <option>Executive Leadership Coaching</option>
+                <option>Team Performance Program</option>
+                <option>Organizational Consulting</option>
+                <option>Corporate Training / Workshop</option>
+                <option>Speaking Engagement</option>
+                <option>General Enquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Message</label>
+              <textarea class="form-input" placeholder="Tell me a bit about your situation and what you're hoping to achieve..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg form-submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+<!-- END CONTACT -->
+
+<!-- ======================== 404 PAGE ======================== -->
+<div id="page-404" class="page">
+  <div class="page-404">
+    <div class="page-404-inner">
+      <div class="num-big">404</div>
+      <h2>Page Not Found</h2>
+      <p>The page you're looking for doesn't exist. It may have been moved or the link may be incorrect.</p>
+      <button class="btn btn-primary btn-lg" onclick="showPage('home')">Back to Home</button>
+    </div>
+  </div>
+</div>
+<!-- END 404 -->
+
+<!-- ======================== FOOTER ======================== -->
+<footer id="main-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">Salim Rahman<span>Corporate Performance Coach</span></div>
+        <p>I help corporate leaders, managers, and executive teams build the clarity, accountability, and leadership skills that drive real performance. Based in Chicago. Working globally.</p>
+        <div class="footer-social">
+          <a href="#">in</a>
+          <a href="#">tw</a>
+          <a href="#">yt</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#" onclick="showPage('services')">Executive Coaching</a></li>
+          <li><a href="#" onclick="showPage('services')">Team Performance</a></li>
+          <li><a href="#" onclick="showPage('services')">Organizational Consulting</a></li>
+          <li><a href="#" onclick="showPage('services')">Strategic Advisory</a></li>
+          <li><a href="#" onclick="showPage('services')">Corporate Training</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="#" onclick="showPage('faq')">FAQ</a></li>
+          <li><a href="#" onclick="showPage('testimonials')">Testimonials</a></li>
+          <li><a href="#" onclick="showPage('events')">Events</a></li>
+          <li><a href="#" onclick="showPage('packages')">Pricing</a></li>
+          <li><a href="#" onclick="showPage('contact')">Contact Me</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Get in Touch</h5>
+        <ul>
+          <li><a href="mailto:salim@salimrahman.com">salim@salimrahman.com</a></li>
+          <li><a href="tel:+13125550182">+1 (312) 555-0182</a></li>
+          <li><a href="#">312 W Monroe St, Suite 1800</a></li>
+          <li><a href="#">Chicago, IL 60606, USA</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Copyright © 2025 Salim Rahman. All rights reserved.</span>
+      <span>Corporate Performance Coach | Chicago, IL</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ===== PAGE NAVIGATION =====
+function showPage(pageId) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  const target = document.getElementById('page-' + pageId);
+  if (target) {
+    target.classList.add('active');
+  } else {
+    document.getElementById('page-404').classList.add('active');
+  }
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  // Update nav active state
+  document.querySelectorAll('[data-page]').forEach(a => {
+    a.classList.toggle('active', a.dataset.page === pageId);
+  });
+
+  // Show/hide footer (hide on 404)
+  const footer = document.getElementById('main-footer');
+  footer.style.display = pageId === '404' ? 'none' : '';
+
+  // Trigger reveals
+  setTimeout(initReveals, 100);
+}
+
+// ===== HAMBURGER =====
+function toggleMenu() {
+  document.getElementById('mobile-nav').classList.toggle('open');
+}
+function closeMenu() {
+  document.getElementById('mobile-nav').classList.remove('open');
+}
+
+// ===== SCROLL HEADER =====
+window.addEventListener('scroll', () => {
+  document.getElementById('main-header').classList.toggle('scrolled', window.scrollY > 20);
+});
+
+// ===== SCROLL REVEAL =====
+function initReveals() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.page.active .reveal').forEach(el => {
+    el.classList.remove('visible');
+    observer.observe(el);
+  });
+}
+window.addEventListener('scroll', initReveals);
+setTimeout(initReveals, 200);
+
+// ===== FAQ TOGGLE =====
+function toggleFaq(el) {
+  const item = el.parentElement;
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+
+// ===== TOAST =====
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  document.getElementById('toast-msg').textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3500);
+}
+
+// ===== FORMS =====
+function handleContact(e) {
+  e.preventDefault();
+  showToast('Thank you! Your message has been sent. I\'ll be in touch within one business day.');
+  e.target.reset();
+}
+function handleNewsletter(e) {
+  e.preventDefault();
+  showToast('You\'re subscribed! Welcome to the list.');
+  e.target.reset();
+}
+
+// ===== INIT =====
+setTimeout(initReveals, 300);
+</script>
+</body>
+</html>
